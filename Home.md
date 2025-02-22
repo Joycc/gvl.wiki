@@ -1,1 +1,2 @@
-Welcome to the - wiki!
+欢迎来到大航海时代：传说中文【征途是星辰大海】wiki站
+![header_bg](https://github.com/user-attachments/assets/95c22a8e-cc0c-4347-b88e-849324ea0924)
